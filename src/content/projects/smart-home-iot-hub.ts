@@ -6,10 +6,10 @@ export default defineProject({
   short: 'Smart Home Hub',
   category: 'Embedded & IoT',
   summary:
-    'Firmware for Wi-Fi smart switches and multi-technique lighting dimmers — and a Matter-based hub to connect them with voice-assistant ecosystems.',
-  status: 'In progress',
-  period: { start: '2025', end: 'present' },
-  updated: '2026-10',
+    'Firmware for Wi-Fi smart switches and multi-technique lighting dimmers, and a Matter-based hub, now production-ready, that connects them with Alexa, Siri and Google Assistant.',
+  status: 'Completed',
+  period: { start: '2025', end: '2026-12' },
+  updated: '2026-12',
   role: 'Embedded software engineer — firmware, RTOS architecture, device integration',
   technologies: ['ESP32', 'ESP8266', 'Nuvoton', 'RTOS', 'Matter', 'Embedded C', 'Wi-Fi', 'PWM', 'DALI'],
   featured: true,
@@ -17,7 +17,7 @@ export default defineProject({
   visual: 'iot-hub',
   overview: [
     'This is my main area of professional work: firmware for smart-home automation products, including Wi-Fi smart switches and lighting dimmers, built on ESP32, ESP8266 and Nuvoton microcontrollers.',
-    'The current focus is a hub based on the Matter protocol, the smart-home standard designed so devices can work across ecosystems such as Alexa, Siri and Google Assistant.',
+    'The centre of it is a hub based on the Matter protocol, the smart-home standard designed so devices can work across ecosystems such as Alexa, Siri and Google Assistant. In December 2026 the hub reached a production release, with a step-by-step process for flashing new hubs and switch panels.',
   ],
   progress: {
     done: [
@@ -25,10 +25,11 @@ export default defineProject({
       'Firmware for dimming controllers supporting Phase-Cut, PWM, DALI and analog dimming.',
       'Peripheral integration over UART, I2C, SPI and GPIO.',
       'RTOS-based task management and real-time device communication.',
-    ],
-    ongoing: [
-      'IoT hub using the Matter protocol.',
-      'Integration with Alexa, Siri and Google Assistant through the hub.',
+      'A hub on the Matter protocol that brings the switches, fans and curtains into Alexa, Siri and Google Assistant.',
+      'A web portal on the hub, protected by an admin password, with light and dark modes.',
+      'The hub reconnects by itself after Wi-Fi and internet outages.',
+      'Control from inside the home, used by the PAT Remote handheld.',
+      'A production release and flashing guide, so new hubs and switch panels can be set up without the development tools.',
     ],
   },
   sections: [
@@ -39,6 +40,6 @@ export default defineProject({
       ],
     },
   ],
-  related: ['lighting-control'],
+  related: ['pat-remote', 'lighting-control'],
   note: 'Product names, internal designs and code belong to PAT IoT Solutions, so this case study describes my role and the engineering at a high level.',
 });

@@ -35,7 +35,7 @@ export const hero: HeroContent = {
       id: 'matter',
       label: 'Matter hub',
       icon: 'Router',
-      detail: 'In progress: an IoT hub using the Matter protocol, aimed at working with Alexa, Siri and Google Assistant.',
+      detail: 'An IoT hub on the Matter protocol that works with Alexa, Siri and Google Assistant, now production-ready.',
       evidence: 'professional',
     },
     {

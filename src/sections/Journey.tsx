@@ -52,8 +52,8 @@ function Head() {
     <SectionHead
       id="journey-title"
       eyebrow="Journey"
-      title="From a first circuit to shipping firmware"
-      lead="B.Tech from 2021 to 2025, an internship, then full-time firmware. Stops with an arrow open a case study."
+      title="From a first circuit to shipping IoT products"
+      lead="B.Tech from 2021 to 2025, an internship, then full-time firmware, and now whole IoT products. Stops with an arrow open a case study."
     />
   );
 }

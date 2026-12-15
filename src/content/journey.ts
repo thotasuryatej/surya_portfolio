@@ -40,8 +40,9 @@ export const journey: Milestone[] = [
     kind: 'work',
     logo: { src: '/images/companies/pat-iot-solutions.webp', alt: 'PAT IoT Solutions logo' },
   },
-  { phase: 'pat', when: '2025', until: 'Present', title: 'Building a Matter hub', text: 'A smart-home hub on the Matter protocol, in progress.', icon: 'House', kind: 'work', project: 'smart-home-iot-hub' },
+  { phase: 'pat', when: '2025', until: 'Dec 2026', title: 'Matter hub, production-ready', text: 'A smart-home hub on the Matter protocol, released for production.', icon: 'House', kind: 'work', project: 'smart-home-iot-hub' },
   { phase: 'pat', when: 'Sep 2026', until: 'Nov 2026', title: 'PAT IoT app, next version', text: 'Redesigned the company’s smart-home app with Claude AI; launched on Android and iOS.', icon: 'MonitorSmartphone', kind: 'work', project: 'pat-iot-app' },
+  { phase: 'pat', when: 'Nov 2026', until: 'Present', title: 'PAT Remote: whole product', text: 'From firmware to IoT product engineering: a handheld remote, problem to device.', icon: 'Watch', kind: 'build', project: 'pat-remote' },
 ];
 
 /** The date label for a stop: "Sep 2025", or "Sep 2025 – Present" when it has an end. */

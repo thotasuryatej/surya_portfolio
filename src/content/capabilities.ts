@@ -22,8 +22,8 @@ export const capabilities: Capability[] = [
     icon: 'Wifi',
     summary: 'Switches, buses and a hub that ties them together.',
     detail:
-      'Wi-Fi smart switches with peripherals on UART, I2C, SPI and GPIO, and a Matter-based hub in progress to connect them with voice-assistant ecosystems.',
-    technologies: ['Wi-Fi', 'UART', 'I2C', 'SPI', 'Matter (in progress)'],
+      'Wi-Fi smart switches with peripherals on UART, I2C, SPI and GPIO, and a production-ready Matter hub that connects them with voice-assistant ecosystems, plus a handheld remote that reaches it inside the home.',
+    technologies: ['Wi-Fi', 'UART', 'I2C', 'SPI', 'Matter'],
     evidence: ['professional'],
     relatedProjects: ['smart-home-iot-hub'],
   },
