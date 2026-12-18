@@ -10,6 +10,7 @@ export function formatDate(d: DateOrPresent): string {
 }
 
 export function formatPeriod(p: Period): string {
-  if (!p.end) return formatDate(p.start);
+  // A period that starts and ends in the same month or year reads once ("Jul 2026", not "Jul 2026 – Jul 2026")
+  if (!p.end || p.end === p.start) return formatDate(p.start);
   return `${formatDate(p.start)} – ${formatDate(p.end)}`;
 }

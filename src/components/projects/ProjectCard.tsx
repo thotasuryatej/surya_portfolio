@@ -8,8 +8,21 @@ import { projectStatusColor } from '../../lib/status';
 import { useProjectRoute } from '../../hooks/useProjectRoute';
 import { asset } from '../../lib/asset';
 import { useLiquidGlass } from '../ui/LiquidGlass';
+import { LiveCover } from './LiveCover';
 
-export function ProjectMedia({ project }: { project: Project }) {
+/** fit: whether the frame crops the cover to fill it ("cover") or shows it whole ("contain"); only live covers need telling */
+export function ProjectMedia({ project, fit = 'cover' }: { project: Project; fit?: 'cover' | 'contain' }) {
+  if (project.cover?.type === 'image' && project.coverScreens) {
+    return (
+      <>
+        <LiveCover cover={project.cover} screens={project.coverScreens} fit={fit} />
+        <span className="pc-illus pc-shot mono">
+          <span className="pc-live-dot" aria-hidden="true" />
+          Real screens
+        </span>
+      </>
+    );
+  }
   if (project.cover?.type === 'image') {
     return (
       <>

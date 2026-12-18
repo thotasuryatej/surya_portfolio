@@ -38,6 +38,15 @@ export interface Media {
   poster?: string;
 }
 
+export interface CoverScreens {
+  /** The cover image's size in pixels, e.g. { width: 1440, height: 900 } */
+  size: { width: number; height: number };
+  /** Where the device's screen sits in the cover, in cover pixels. A round screen fills the box as a circle. */
+  screen: { x: number; y: number; width: number; height: number; shape: 'round' | 'rect'; radius?: number };
+  /** Screenshots shown in turn, each already cut to the screen's shape. The first should match the cover. */
+  images: string[];
+}
+
 /* ------------------------------------------------------------------ Profile */
 
 export interface SocialLink {
@@ -203,6 +212,11 @@ export interface Project {
   visual?: string;
   /** Optional image to use instead of the illustration on the card. */
   cover?: Media;
+  /**
+   * Brings a cover banner to life: real screenshots take turns on the device drawn in the banner.
+   * Positions are in the cover image's own pixels, so the screens line up at any size.
+   */
+  coverScreens?: CoverScreens;
   /** Interactive diagram key(s) shown in the case study, in order (src/components/diagrams). */
   diagram?: string | string[];
   overview: string[];

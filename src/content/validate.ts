@@ -72,6 +72,11 @@ export function validateContent(fileExists: (publicPath: string) => boolean): Is
       checkAsset(where, m.poster);
       if (!m.alt?.trim()) err(where, `media "${m.src}" needs alt text`);
     }
+    if (p.coverScreens) {
+      if (!p.cover) err(where, 'coverScreens needs a cover image to sit on');
+      if (p.coverScreens.images.length < 2) warn(where, 'coverScreens has fewer than two images, so nothing will change');
+      for (const src of p.coverScreens.images) checkAsset(where, src);
+    }
     for (const l of p.links ?? []) checkLink(where, l.href);
     if (p.summary.length > 220) warn(where, `summary is ${p.summary.length} characters — cards read best under ~200`);
   }

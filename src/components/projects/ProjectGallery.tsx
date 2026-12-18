@@ -320,7 +320,7 @@ function Card({ project, centre, setRef, onClick }: { project: Project; centre: 
         onPointerLeave={cursor.onPointerLeave}
       >
         <div className="pg-media">
-          <ProjectMedia project={project} />
+          <ProjectMedia project={project} fit="contain" />
         </div>
         <span className="pg-shade" />
         <span className="ps-glare" />

@@ -125,7 +125,7 @@ function StripCard({ project, index, total }: { project: Project; index: number;
         Project {index + 1} of {total}
       </p>
       <div className="pc-media pst-media" aria-hidden="true">
-        <ProjectMedia project={project} />
+        <ProjectMedia project={project} fit="contain" />
       </div>
       <div className="pst-body">
         <div className="pc-meta">

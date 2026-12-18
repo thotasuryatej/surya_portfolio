@@ -37,6 +37,6 @@ export const profile: Profile = {
     // To update: edit resume-source/resume.html, run `npm run resume`, then change `updated`.
     file: '/resume/Surya-Tej-Resume.pdf',
     downloadName: 'Surya-Tej-Resume.pdf',
-    updated: '2026-11',
+    updated: '2026-12',
   },
 };

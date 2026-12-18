@@ -6,18 +6,18 @@ export default defineProject({
   short: 'Smart Home Hub',
   category: 'Embedded & IoT',
   summary:
-    'Firmware for Wi-Fi smart switches and multi-technique lighting dimmers, and a Matter-based hub, now production-ready, that connects them with Alexa, Siri and Google Assistant.',
+    'Firmware for Wi-Fi smart switches and lighting dimmers, and a production-ready Matter hub at the centre of the PAT home: it works with Alexa, Siri and Google Assistant, the PAT IoT app and PAT Remote.',
   status: 'Completed',
   period: { start: '2025', end: '2026-12' },
   updated: '2026-12',
   role: 'Embedded software engineer — firmware, RTOS architecture, device integration',
   technologies: ['ESP32', 'ESP8266', 'Nuvoton', 'RTOS', 'Matter', 'Embedded C', 'Wi-Fi', 'PWM', 'DALI'],
-  featured: true,
   order: 1,
   visual: 'iot-hub',
   overview: [
     'This is my main area of professional work: firmware for smart-home automation products, including Wi-Fi smart switches and lighting dimmers, built on ESP32, ESP8266 and Nuvoton microcontrollers.',
     'The centre of it is a hub based on the Matter protocol, the smart-home standard designed so devices can work across ecosystems such as Alexa, Siri and Google Assistant. In December 2026 the hub reached a production release, with a step-by-step process for flashing new hubs and switch panels.',
+    'The hub is the centre of the PAT system: the switches and dimmers connect to it, the PAT IoT app reaches it from anywhere, and the PAT Remote handheld reaches it from inside the home, even when the internet is down.',
   ],
   progress: {
     done: [
@@ -40,6 +40,6 @@ export default defineProject({
       ],
     },
   ],
-  related: ['pat-remote', 'lighting-control'],
+  related: ['pat-remote', 'pat-iot-app', 'lighting-control'],
   note: 'Product names, internal designs and code belong to PAT IoT Solutions, so this case study describes my role and the engineering at a high level.',
 });
